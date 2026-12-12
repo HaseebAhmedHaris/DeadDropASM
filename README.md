@@ -147,14 +147,15 @@ The program was tested with multiple scenarios:
 ---
 ## 📸 Screenshots
 
+
 ### 1. Login Screen (Masked Password)
-![Login Screen](<img width="863" height="273" alt="Picture1" src="https://github.com/user-attachments/assets/dbbf1fb4-9384-44a5-b6e4-8e95234b6949" />)
+![Login Screen](Screenshots/login.png)
 
 ### 2. Main Menu
-![Main Menu](<img width="513" height="229" alt="Picture2" src="https://github.com/user-attachments/assets/9f13078a-1ddd-4fed-856b-700cb39d9d58" />)
+![Main Menu](Screenshots/menu.png)
 
 ### 3. Viewing Secret Notes
-![View Notes](<img width="865" height="146" alt="Picture3" src="https://github.com/user-attachments/assets/99642b78-99a2-4131-bdb4-dba92cf3bfb0" />)
+![View Notes](Screenshots/viewnote.png)
 
 ---
 
