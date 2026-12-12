@@ -16,6 +16,7 @@ The project demonstrates how real-world security concepts — **bitwise XOR encr
 - [How to Build & Run](#how-to-build--run)
 - [COAL Concepts Applied](#coal-concepts-applied)
 - [Testing](#testing)
+- [Program Interface (Console Output)](#program-interface-console-output)
 - [Limitations & Future Enhancements](#limitations--future-enhancements)
 - [Team](#team)
 - [Course Info](#course-info)
@@ -72,107 +73,9 @@ The system:
 
 ## Project Structure
 
-```
-Gym Management System/      ← repo root
+```text
+DeadDrop-ASM/               ← repo root
 ├── DeadDrop.asm            ← main source code
 ├── Final Project Report.pdf ← project report
 ├── README.md               ← this file
 └── .gitignore
-```
-
----
-
-## How to Build & Run
-
-### Prerequisites
-- **Visual Studio 2022** (Community edition is fine)
-- **Irvine32 library** — [Download here](https://kipirvine.com/asm/gettingStartedVS2022/index.htm) (follow the setup guide)
-- MASM assembler (bundled with VS)
-
-### Steps
-1. Open Visual Studio → **Create a new project** → **Empty Project (C++)**.
-2. Right-click the project → **Add** → **New Item** → **C++ File (.cpp)**. Name it `DeadDrop.asm`.
-3. Paste the contents of `DeadDrop.asm` into the file.
-4. Right-click the project → **Build Dependencies** → **Build Customizations** → check **masm**.
-5. Right-click `DeadDrop.asm` → **Properties** → **Item Type** → **Microsoft Macro Assembler**.
-6. Set the project to **x86 (32-bit)** configuration.
-7. Press **Ctrl + F5** to build and run.
-
-> ⚠️ Make sure the Irvine32 library is properly configured — otherwise `INCLUDE Irvine32.inc` will fail.
-
----
-
-## COAL Concepts Applied
-
-| Concept | Where Used | What It Does |
-| :--- | :--- | :--- |
-| **Registers & Arithmetic (`INC`)** | `input_loop` | Increments `ESI` to point to the next memory address. |
-| **Boolean & Comparison (`XOR`, `CMP`, `TEST`)** | `encrypt_loop`, `input_loop` | XOR encrypts password. `CMP` verifies length/characters. `TEST` checks for empty inputs. |
-| **Jumps & Loops (`JMP`, `JE`, `JNE`, `JL`, `JG`, `LOOP`)** | Throughout | Controls program flow (menu → note, login → fail). |
-| **Arrays & Pointers (`OFFSET`, `[ESI]`)** | `encrypt_loop`, `save_note` | Manipulates strings character-by-character in memory. |
-| **Irvine32 Library** | `main` | `WriteString`, `ReadChar`, `WriteChar`, `Crlf` for UI. |
-| **Stack (`PUSH`, `POP`)** | `input_loop` | Saves the original character while the backspace trick clears the screen. |
-
----
-
-## Testing
-
-The program was tested with multiple scenarios:
-
-| Test Case | Expected Result | Status |
-| :--- | :--- | :--- |
-| Correct password (`secret`) | Access Granted → Menu shown | ✅ Pass |
-| Incorrect password | Access Denied → Program exits | ✅ Pass |
-| Empty input | Treated as wrong password | ✅ Pass |
-| Buffer overflow attempt (>19 chars) | Extra characters ignored | ✅ Pass |
-| Save multiple notes | New notes appended without overwriting | ✅ Pass |
-| View notes after logout/login | Notes persist in RAM | ✅ Pass |
-
----
-
-## Limitations & Future Enhancements
-
-### Limitations
-- Data is stored in **RAM only** — not saved to disk (no File I/O implemented).
-- Password is **hardcoded** and cannot be changed by the user at runtime.
-- **Console-based interface** only.
-
-### Future Enhancements
-- Add **File I/O** (save/load notes from disk).
-- Allow **multiple user accounts** with changeable passwords.
-- Implement **stronger encryption** (e.g., AES-like algorithm).
-- Add **account lockout** after multiple failed attempts.
-- Improve **masked input** to support backspace editing.
-
----
-
-## Team
-
-| Name | Student ID | Contribution |
-| :--- | :--- | :--- |
-| **Haseeb Ahmed** | 20251-39916 | Program design & full code implementation |
-| **Amaanullah Memon** | 20251-39357 | Report writing & testing |
-| **Angal Magsi** | 20251-39359 | Research & documentation |
-
----
-
-## Course Info
-
-| Field | Details |
-| :--- | :--- |
-| **Course** | Computer Organization and Assembly Language (CSP-241) |
-| **Semester** | 3rd Semester, Fall 2026 |
-| **Instructor** | Syed Shabeeb Raza |
-| **Institution** | Institute of Business Management (IoBM), College of Computer Science & Information Systems |
-| **Submission Date** | 17th December, 2026 |
-
----
-
-## License
-
-This project is open-source and available under the **MIT License**.
-
----
-
-> _"Sir Shabeeb Will Award Us Full Marks — Assumption: Inshallah"_
-> — Pre-loaded in the DeadDrop vault 🕶️
