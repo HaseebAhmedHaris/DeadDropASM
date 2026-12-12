@@ -145,19 +145,6 @@ The program was tested with multiple scenarios:
 - Improve **masked input** to support backspace editing.
 
 ---
-## 📸 Screenshots
-
-
-### 1. Login Screen (Masked Password)
-![Login Screen](Screenshots/login.png)
-
-### 2. Main Menu
-![Main Menu](Screenshots/menu.png)
-
-### 3. Viewing Secret Notes
-![View Notes](Screenshots/viewnote.png)
-
----
 
 ## Team
 
