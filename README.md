@@ -145,6 +145,20 @@ The program was tested with multiple scenarios:
 - Improve **masked input** to support backspace editing.
 
 ---
+## 📸 Screenshots
+
+### 1. Login Screen (Masked Password)
+![Login Screen](<img width="468" height="181" alt="image" src="https://github.com/user-attachments/assets/ed50e25d-f938-486c-9ca2-447c709dcd93" />
+)
+
+### 2. Main Menu
+![Main Menu](<img width="468" height="209" alt="image" src="https://github.com/user-attachments/assets/49f44cfc-ee39-4889-8ed7-027eec5b666b" />
+)
+
+### 3. Viewing Secret Notes
+![View Notes](<img width="495" height="134" alt="image" src="https://github.com/user-attachments/assets/ab9ad21c-3011-44fd-9224-456a1d19c60e" />)
+
+---
 
 ## Team
 
