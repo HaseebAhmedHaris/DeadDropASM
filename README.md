@@ -154,7 +154,14 @@ The password is masked using asterisks `*` to prevent shoulder surfing. The inpu
 ```text
 --- SECRET AGENT LOGIN ---
 Enter Password: ******
+```
+Your Secret Note: 
+TOP SECRET: Sir Shabeeb Will Award Us Full Marks
+Assumption: Inshallah
+[New Note typed by user]
 
+### 2. Main Menu (After Successful Login)
+```text
 ACCESS GRANTED! Welcome Agent.
 
 --- SECRET VAULT MENU ---
@@ -162,19 +169,14 @@ ACCESS GRANTED! Welcome Agent.
 2. View Note
 3. Logout
 Enter Choice:
-
+```
+### 3. Viewing Secret Notes
+```text
 Your Secret Note: 
 TOP SECRET: Sir Shabeeb Will Award Us Full Marks
 Assumption: Inshallah
 [New Note typed by user]
-
-
 ```
-
-### Yeh kaise kaam karega?
-Jab tum yeh code GitHub par paste karoge, toh GitHub is ` ```text ` wale block ko ek **mini-terminal** ki tarah dikhayega. Teacher ko bilkul clear nazar aayega ke program chalne ke baad screen kaisi dikhti hai, aur tumhe screenshots upload karne ki tension bhi nahi rahegi.
-
-Isko README mein add kar ke commit kar do. Agar koi aur cheez missing ho toh batao!
 ---
 ## Team
 
